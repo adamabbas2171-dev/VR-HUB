@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": "vrchat",
+    "name": "VRChat",
+    "category": "VRChat",
+    "platform": "PC VR",
+    "compatibility": "Rift CV1 compatible",
+    "storeUrl": "https://store.steampowered.com/app/438100/",
+    "launchUri": "steam://rungameid/438100",
+    "installHint": "Install through Steam"
+  },
+  {
+    "id": "beatsaber",
+    "name": "Beat Saber",
+    "category": "Beat Saber",
+    "platform": "PC VR",
+    "compatibility": "PC VR; verify current CV1 support",
+    "storeUrl": "https://store.steampowered.com/app/620980/",
+    "launchUri": "steam://rungameid/620980",
+    "installHint": "Install through Steam"
+  },
+  {
+    "id": "gorillatag",
+    "name": "Gorilla Tag",
+    "category": "Gorilla Tag",
+    "platform": "PC VR",
+    "compatibility": "PC VR; verify current CV1 support",
+    "storeUrl": "https://store.steampowered.com/app/1533390/",
+    "launchUri": "steam://rungameid/1533390",
+    "installHint": "Install through Steam"
+  },
+  {
+    "id": "steamvr",
+    "name": "SteamVR",
+    "category": "SteamVR Games",
+    "platform": "PC VR",
+    "compatibility": "Rift CV1 with supported runtime",
+    "storeUrl": "https://store.steampowered.com/app/250820/",
+    "launchUri": "steam://rungameid/250820",
+    "installHint": "Install through Steam"
+  },
+  {
+    "id": "roblox",
+    "name": "Roblox",
+    "category": "Roblox",
+    "platform": "PC",
+    "compatibility": "VR support varies by experience",
+    "storeUrl": "https://www.roblox.com/",
+    "launchUri": "https://www.roblox.com/",
+    "installHint": "Install Roblox officially"
+  },
+  {
+    "id": "meta-pc",
+    "name": "Meta PC VR Catalog",
+    "category": "Meta PC VR",
+    "platform": "PC VR",
+    "compatibility": "Check individual Rift CV1 support",
+    "storeUrl": "https://www.meta.com/experiences/",
+    "launchUri": "",
+    "installHint": "Install through Meta Quest Link PC app"
+  },
+  {
+    "id": "meta-quest",
+    "name": "Meta Quest Catalog",
+    "category": "Meta Quest",
+    "platform": "Quest standalone",
+    "compatibility": "Quest headset required; not compatible with Rift CV1",
+    "storeUrl": "https://www.meta.com/experiences/",
+    "launchUri": "",
+    "installHint": "Install on supported Quest headset"
+  },
+  {
+    "id": "webxr",
+    "name": "Browser VR",
+    "category": "Browser VR",
+    "platform": "WebXR",
+    "compatibility": "Browser and headset dependent",
+    "storeUrl": "https://immersiveweb.dev/",
+    "launchUri": "https://immersiveweb.dev/",
+    "installHint": "Open in compatible browser"
+  }
+]
